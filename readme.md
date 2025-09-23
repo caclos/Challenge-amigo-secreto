@@ -1,3 +1,3 @@
 -
-Game
+Challenge Amigo Secreto
 -
